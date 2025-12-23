@@ -1,0 +1,22 @@
+# Python
+.venv311/
+__pycache__/
+*.pyc
+
+# ML / Keras
+*.h5
+*.keras
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+ssh -T git@github.com
+ssh -T git@github.com.pub
+.gitconfig
